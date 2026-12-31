@@ -310,3 +310,27 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .main-nav ul {
+    justify-content: flex-start;
+  }
+
+  .stats {
+    flex-direction: row;
+  }
+
+  .card {
+    flex-basis: calc(50% - 0.5rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: calc(25% - 0.75rem);
+  }
+}
